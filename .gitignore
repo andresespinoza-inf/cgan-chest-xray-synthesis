@@ -1,0 +1,22 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local experiment outputs, checkpoints & datasets
+work_cgan_xray/
+data/
+*.npz
+*.pt
+*.pth
+*.zip
+
+# Kaggle credentials (never commit!)
+kaggle.json
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
